@@ -25,22 +25,22 @@
     "Agent disconnected" : {
 
     },
-    "A cloud session connected to this device and took over your session. The end user's IP is not exposed." : {
-
-    },
-    "A cloud session took over your session. The device reports gateway %@; the end user's IP is not exposed." : {
-
-    },
-    "Another local peer connected to this device and took over your session. Peer IP: %@" : {
-
-    },
     "Another peer connected to this device and took over your session. Looking up peer details…" : {
+
+    },
+    "Another peer connected to this device and took over your session. Most recently reported cloud gateway: %@; the end user's IP is not exposed." : {
+
+    },
+    "Another peer connected to this device and took over your session. Most recently reported local source: %@" : {
+
+    },
+    "Another peer connected to this device and took over your session. Most recently reported source: %@" : {
 
     },
     "Another peer connected to this device and took over your session. The device did not expose its identity." : {
 
     },
-    "Another session connected to this device and took over your session. Reported source: %@" : {
+    "Another peer connected to this device and took over your session. The most recently reported session used the cloud route; the end user's IP is not exposed." : {
 
     },
     "Auto" : {

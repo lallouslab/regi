@@ -1,7 +1,7 @@
 import Foundation
 
-/// Best-effort identity for the session that most recently asked the
-/// JetKVM device to start WebRTC. Current firmware sends
+/// Best-effort source metadata for the session request most recently
+/// recorded by the JetKVM device. Current firmware sends
 /// `otherSessionConnected` with no params, so this is correlated from the
 /// device's per-source Prometheus metric immediately after that event.
 public struct TakeoverPeer: Equatable, Sendable {

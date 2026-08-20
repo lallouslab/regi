@@ -780,7 +780,7 @@ public final class JetKVMBackend: KVMBackend {
                 self?.takeoverPeer = peer
                 self?.takeoverPeerLookupComplete = true
                 if let peer {
-                    log.notice("session taken over by sourceType=\(peer.sourceType, privacy: .public) source=\(peer.source, privacy: .public)")
+                    log.notice("session taken over; most recently reported sourceType=\(peer.sourceType, privacy: .public) source=\(peer.source, privacy: .public)")
                 } else {
                     log.notice("session taken over; device metrics did not identify the peer")
                 }

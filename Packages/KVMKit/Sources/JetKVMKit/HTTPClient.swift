@@ -68,10 +68,10 @@ public final class HTTPClient: @unchecked Sendable {
         try await get("/device")
     }
 
-    /// `GET /metrics` — correlate the newest WebRTC session request with
-    /// the source recorded by the device. Current firmware's
+    /// `GET /metrics` — read the source recorded for the newest WebRTC
+    /// session request. Current firmware's
     /// `otherSessionConnected` notification has null params, so this is the
-    /// only non-invasive way for a client to identify a local takeover peer.
+    /// only non-invasive source hint available after a local takeover.
     /// Returns nil on firmware without the per-source metric.
     public func getLatestSessionRequestPeer() async throws -> TakeoverPeer? {
         let url = endpoint.httpURL(path: "/metrics")
